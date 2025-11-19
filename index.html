@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hostel Locater</title>
+    <!-- Linking Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+    <!-- linking swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+    
+  <!-- HEADER / NAVBAR-->
+  <header>
+    <nav class="navbar section-content">
+      <a href="#" class="nav-logo">
+          <h2 class="logo-text">🏨Hostel locater</h2>
+      </a>
+      <ul class="nav-menu">
+        <button id="menu-close-button" class="fas fa-times"></button>
+        <li class="nav-item">
+          <a href="#" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="#hostels" class="nav-link">Hostels</a>
+        </li>
+        <li class="nav-item">
+          <a href="#testimonials" class="nav-link">Cafe</a>
+        </li>
+        <li class="nav-item">
+          <a href="#contact" class="nav-link">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a href="index1.html"  class="nav-link login-link">Login</a>
+          <!-- <a href="btnLogin-popup"  class="btnLogin-popup nav-link login-link">Login</a> -->
+        </li>
+      </ul>
+      
+      <button id="menu-open-button" class="fas fa-bars" -></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero-section ">
+        <div class="section-content">
+            <div class="hero-details">
+                <h2 class="title">Best Hostels</h2>
+                <h3 class="subtiltle">Your Home Away From Home!</h3>
+                <p class="description">Your ultimate destination for discovering affordable and comfortable accommodations </p>
+                <div class="buttons" >
+                    <a href="#hostels" class="button order-now" >View Hostels</a>
+                    <a href="#contact" class="button contact-Us">Contact Us</a>
+                </div>
+            </div>
+            <!-- <div class="hero-image-wrapper">
+                <img src="images/hero-section-image.jpg" alt="Hero" class="hero-image">
+            </div> -->
+            <dotlottie-player
+                    src="https://lottie.host/c82f3ebb-e9e6-44ed-8b57-a40711cfb83d/TUUAzu4sK5.lottie"
+                    background="transparent"
+                    speed="1"
+                    style="width: 500px; height: 500px"loop autoplay 
+            ></dotlottie-player>
+        </div>
+        <div class="marquee-wrapper">
+            <div class="marquee-text">Hostels Available - Book Now</div>
+        </div>
+        
+        
+    </section>
+    <!-- ======================================================= -->
+     <!-- <h1 class="title">Scroll to activate</h1> -->
+     <!-- <div style="min-height: 40em;"></div> -->
+     <div class="counters">
+        <div>
+            <div class="counter">
+                <h1><span data-count="10">0</span></h1>
+                <h3>Number of Hostels</h3>
+            </div>
+            <div class="counter">
+                <h1><span data-count="800">0</span>+</h1>
+                <h3>Boys Enrolled</h3>
+            </div>
+            <div class="counter">
+                <h1><span data-count="450">0</span>+</h1>
+                <h3>Girls Enrolled</h3>
+            </div>
+            <div class="counter">
+                <h1><span data-count="90">0</span>%</h1>
+                <h3>Satisfied students</h3>
+            </div>
+        </div>
+
+     </div>
+    
+    <!-- About section -->
+    <section class="about-section" id="about">
+      <div class="section-content">
+          <!-- <div class="about-image-wrapper autoShowDown">
+              <img src="images/about-image.jpg" alt="About" class="about-image">
+          </div> -->
+          <dotlottie-player
+                src="https://lottie.host/c628edad-c448-4ac9-b055-d4bb3a82bcf9/akqVmyNCvK.lottie"
+                background="transparent"
+                speed="1"
+                style="width: 500px; height: 500px"loop autoplay
+            ></dotlottie-player>
+          <div class="about-details">
+              <h2 class="section-title autoShowRight">About Us</h2>
+              <p class="text autoShowRight">Our platform is designed to make finding a comfortable and convenient place to stay hassle-free. With detailed descriptions, transparent pricing, and trusted reviews, we ensure you have all the information needed to make the right choice</p>
+              <div class="social-link-list">
+                  <a href="https://www.facebook.com/profile.php?id=100026765830486" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="https://www.instagram.com/_sameer_singh_002/" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+              </div>
+          </div>
+          
+      </div>
+   </section>
+   
+    <div class="container" id="hostels">
+        <h1 class="heading autoShowRight" >HOSTELS</h1>
+        <div class="card autoShowDown" style ="--clr:#009688;">
+            <div class="imgBx">
+                <img src="./images/tagore.jpg" alt="">
+            </div>
+            <div class = content>
+                <h2>TAGORE HOSTEL</h2>
+                <h2>(BOYS)</h2>
+                <ul>
+                    <li>Three Seater(With AC)</li>
+                    <li>Three Seater(Without AC)</li>
+                    <li>[No attached Bathroom]</li>
+                </ul>
+                <a href="tagore.html">Read More</a>
+            </div>
+        </div>
+        <div class="card autoShowDown" style ="--clr:#ff3e7f;">
+            <div class="imgBx">
+                <img src="./images/jawahar.jpg" alt="">
+            </div>
+            <div class = content>
+                <h2>JAWAHAR HOSTEL</h2>
+                <h2>(BOYS)</h2>
+                <ul>
+                    <li>Two Seater(With AC)</li>
+                    <li>Two Seater(Without AC)</li>
+                    <li>[No attached Bathroom]</li>
+                </ul>
+                <!-- <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore repellendus, obcaecati deleniti odit quasi magnam corrupti quod veritatis tempora esse quidem numquam accusantium totam assumenda!</p> -->
+                <a href="tagore.html">Read More</a>
+            </div>
+        </div>
+        <div class="card autoShowDown" style ="--clr:#03a9f4;">
+            <div class="imgBx">
+                <img src="images/vivekanand.jpeg" alt="">
+            </div>
+            <div class = content>
+                <h2>VIVEKANAND  HOSTEL</h2>
+                <h2>(BOYS)</h2>
+                <ul>
+                    <li>Three Seater(With AC)</li>
+                    <li>Three Seater(Without AC)</li>
+                    <li>[No attached Toilet]</li>
+                </ul>
+                <!-- <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore repellendus, obcaecati deleniti odit quasi magnam corrupti quod veritatis tempora esse quidem numquam accusantium totam assumenda!</p> -->
+                <a href="tagore.html">Read More</a>
+            </div>
+            
+        </div>
+        <div class="card autoShowDown" style ="--clr:#ff3e7f;">
+            <div class="imgBx">
+                <img src="images/mandela.jpeg" alt="">
+            </div>
+            <div class = content>
+                <h2>MANDELA HOSTEL</h2>
+                <h2>(GIRLS)</h2>
+                <ul>
+                    <li>Single Seater (with AC) </li>
+                    <li>Two Seater AC (Attached Toilet)</li>
+                    <li>Two Seater Non AC(Attached Toilet)</li>
+                </ul>
+                <!-- <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore repellendus, obcaecati deleniti odit quasi magnam corrupti quod veritatis tempora esse quidem numquam accusantium totam assumenda!</p> -->
+                <a href="tagore.html">Read More</a>
+            </div>
+        </div>
+        <div class="card autoShowDown" style ="--clr:#009688;">
+            <div class="imgBx">
+                <img src="images/sarojni.jpeg" alt="">
+            </div>
+            <div class = content>
+                <h2>SAROJNI HOSTEL</h2>
+                <h2>(GIRLS)</h2>
+                <ul>
+                    <li>Single Seater(Both AC and Non AC)</li>
+                    <li>Two Seater(Both AC and Non AC)</li>
+                    <li>Three Seater(Both AC and Non AC)</li>
+                    
+                </ul>
+                <!-- <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore repellendus, obcaecati deleniti odit quasi magnam corrupti quod veritatis tempora esse quidem numquam accusantium totam assumenda!</p> -->
+                <a href="tagore.html">Read More</a>
+            </div>
+        </div>
+        <div class="card autoShowDown" style ="--clr:#03a9f4;">
+            <div class="imgBx">
+                <img src="images/kasturba.jpg" alt="">
+            </div>
+            <div class = content>
+                <h2>KASTURBA HOSTEL</h2>
+                <h2>(GIRLS)</h2>
+                <ul>
+                    <li>Single Seater(Both AC and Non AC)</li>
+                    <li>Two Seater(Both AC and Non AC)</li>
+                    <li>Three Seater(Both AC and Non AC)</li>
+                    
+                </ul>
+                <!-- <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore repellendus, obcaecati deleniti odit quasi magnam corrupti quod veritatis tempora esse quidem numquam accusantium totam assumenda!</p> -->
+                <a href="tagore.html">Read More</a>
+            </div>
+        </div>
+        
+       
+        
+    </div>
+    
+
+   <!-- cafe -->
+    <section class="testimonials-section" id="cafe">
+        <h2 class="section-title autoShowRight">NEAR BY CAFE/ RESTURANTS</h2>
+        <div class="section-content autoShowDown">
+            <div class="slider-container swiper ">
+                <div class="slider-wrapper ">
+                    <ul class="testimonials-list swiper-wrapper">
+                        <li class="testimonial swiper-slide ">
+                            <img src="images/appetito.jpg" alt="User" class="user-image ">
+                            <h3 class="name ">APPETITO</h3>
+                            <i class="feedback">R3, Knowledge Park II, Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/vd8pud6" class="button order-now">Directions</a>
+                                
+                            </div>
+                        </li>
+                        <li class="testimonial swiper-slide">
+                            <img src="images/Dwood_cafe.jpg" alt="User" class="user-image">
+                            <h3 class="name">D'WOOD CAFE</h3>
+                            <i class="feedback">GM Mall, Jagat Farm, Block E, Gamma 1 , Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/AY6537F" class="button order-now">Directions</a>
+                            </div>
+                        </li>
+                        <li class="testimonial swiper-slide">
+                            <img src="images/rukma_cafe.jpg" alt="User" class="user-image">
+                            <h3 class="name">RUKMA CAFE</h3>
+                            <i class="feedback">DELCOURT, Jaypee Greens, Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/pzkixYz" class="button read-more">Directions</a>
+                            </div>
+                        </li>
+                        <li class="testimonial swiper-slide">
+                            <img src="images/uncle_cafe.jpg" alt="User" class="user-image">
+                            <h3 class="name">UNCLE'S CAFE</h3>
+                            <i class="feedback">Plot No 32 - 34, near Block No 01, Knowledge Park III, Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/dfS6ZuA" class="button read-more">Directions</a>
+                            </div>
+                        </li>
+                        <li class="testimonial swiper-slide">
+                            <img src="images/berry_berry.jpg" alt="User" class="user-image">
+                            <h3 class="name">BREW BERRY</h3>  
+                            <i class="feedback">21/D2, knowledge park |||, Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/3Zh8aGh" class="button read-more">Directions</a>
+                            </div>
+                        </li>
+                        <li class="testimonial swiper-slide">
+                            <img src="images/rosebud_cafe.jpg" alt="User" class="user-image">
+                            <h3 class="name">ROSEBUD CAFE</h3>
+                            <i class="feedback">Near Raja dhaba, Amritpuram,  Gamma 1, Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/oBSvyWz" class="button read-more">Directions</a>
+                            </div>
+                        </li>
+                        <li class="testimonial swiper-slide">
+                            <img src="images/hb_cafe.jpg" alt="User" class="user-image">
+                            <h3 class="name">H B CAFE</h3>
+                            <i class="feedback">D-22, Omaxe India trade Center, HB Cafe, Alpha 2, Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/aNbntCW" class="button read-more">Directions</a>
+                            </div>
+                        </li>
+                        <li class="testimonial swiper-slide">
+                            <img src="images/cafe_connection.jpg" alt="User" class="user-image">
+                            <h3 class="name">CAFE CONNECTION</h3>
+                            <i class="feedback">Omaxe India Trade Center, Sector Alpha II, Greater Noida</i>
+                            <div class="buttons">
+                                <a href="https://g.co/kgs/YPS2myz" class="button read-more">Directions</a>
+                            </div>
+                        </li>
+                        
+                        
+                       
+                        
+                        
+                        
+                        
+                        
+                    </ul>
+
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact section -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="section-content">
+            <ul class="contact-info-list">
+                <li class="contact-info">
+                    <i class="fa-solid fa-location-crosshairs"></i>
+                    <p>Sharda University , knowledge park 3 , greater noida</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-envelope"></i>
+                    <p>princerajj0527@gmail.com</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>8709997454</p>
+                </li>
+            </ul>
+
+            <form action="https://formsubmit.co/sameer2sharda@gmail.com" method="POST" class="contact-form">
+                
+                <input type="text" name="name" required placeholder="Your name" class="form-input" required>
+                <input type="email" name="email"  required placeholder="Your email" class="form-input" required>
+                <textarea name="message"   required placeholder="Your message" class="form-input" required></textarea>
+                <button class="submit-button">Submit</button>
+            </form>
+        </div>
+
+    </section>
+      
+  </main>
+  <!-- Linking swiper script -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <script src="script.js"></script>
+    <script
+  src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+  type="module"
+></script>
+</body>
+</html>
