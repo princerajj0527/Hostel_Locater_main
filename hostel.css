@@ -11,8 +11,10 @@ a{
     text-decoration: none;
 }
 
+
 :root {
     /* Colors */
+    text-decoration: none;
     --white-color: #fff;
     --dark-color: #252525;
     --primary-color: #057f77;
